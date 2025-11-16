@@ -1,0 +1,92 @@
+/* ======= ESTILO GERAL ======= */
+
+body {
+    margin: 0;
+    padding: 0;
+    background: #000000;
+    font-family: 'Arial', sans-serif;
+    color: #ffffff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    padding: 20px;
+}
+
+/* ======= CARTÃO PRINCIPAL ======= */
+
+.card {
+    background: rgba(255, 255, 255, 0.04);
+    padding: 35px;
+    border-radius: 15px;
+    width: 100%;
+    max-width: 380px;
+    text-align: center;
+    border: 2px solid #D40000;
+    box-shadow: 0 0 20px rgba(212, 0, 0, 0.5);
+    backdrop-filter: blur(10px);
+}
+
+/* ======= LOGO ======= */
+
+.logo {
+    width: 160px;
+    margin-bottom: 20px;
+}
+
+/* ======= TEXTO ======= */
+
+h1 {
+    font-size: 28px;
+    margin: 10px 0;
+    color: #ffffff;
+    text-transform: uppercase;
+}
+
+.bio {
+    font-size: 14px;
+    opacity: 0.85;
+    margin-bottom: 25px;
+}
+
+/* ======= BOTÕES DAS REDES ======= */
+
+.links .btn {
+    display: block;
+    text-decoration: none;
+    padding: 14px;
+    margin: 10px 0;
+    border-radius: 8px;
+    font-weight: bold;
+    transition: 0.25s;
+    font-size: 16px;
+}
+
+/* Cores específicas */
+.insta  { background: #D40000; color: #fff; }
+.tiktok { background: #000000; color: #fff; border: 1px solid #fff; }
+.yt     { background: #FF0000; color: #fff; }
+.twitch { background: #6441A5; color: #fff; }
+.kick   { background: #52FF00; color: #000; }
+
+.btn:hover {
+    transform: scale(1.07);
+    filter: brightness(1.1);
+}
+
+/* ======= RESPONSIVIDADE ======= */
+
+@media (max-width: 480px) {
+    .card {
+        padding: 25px;
+        max-width: 95%;
+    }
+
+    .logo {
+        width: 130px;
+    }
+
+    h1 {
+        font-size: 24px;
+    }
+}
